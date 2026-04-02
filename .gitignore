@@ -1,0 +1,3 @@
+# local secrets/cache
+credentials.txt
+*.log
